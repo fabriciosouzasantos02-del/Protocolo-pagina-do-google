@@ -1,0 +1,6 @@
+{
+  "name": "The Lunar Protocol — Natural Deworming",
+  "description": "Multilingual landing page (PT, EN, DE, ES, FR) with automatic device and browser language detection, live lunar window calculation, and custom editorial artwork.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
