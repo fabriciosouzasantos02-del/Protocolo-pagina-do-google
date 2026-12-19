@@ -41,7 +41,7 @@ export interface TranslationContent {
   h1: HighlightHeading;
   subtitle: string;
   cta: string;
-  heroTrust: string;
+  learnMore: string;
   shockLabel: string;
   shockH: HighlightHeading;
   shockSub: string;
@@ -128,7 +128,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     subtitle:
       'O Protocolo da Lua é o caminho completo, natural e caseiro para libertar seu corpo dos parasitas que vivem em você há anos — no ritmo da lua, passo a passo.',
     cta: 'Acesse agora o protocolo de desparasitação',
-    heroTrust: 'Acesso imediato via Hotmart · 5 idiomas inclusos · Garantia de 15 dias',
+    learnMore: 'Saiba mais',
     shockLabel: '01. A origem',
     shockH: {
       before: 'A verdade desconfortável que ',
@@ -413,7 +413,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     },
     finalSub: 'Seu corpo já trabalhou demais para eles. Agora trabalhe por ele.',
     footer:
-      'Este protocolo compartilha práticas tradicionais e naturais com fins educativos e não substitui diagnóstico ou tratamento médico. Se você tem sintomas, está grávida, amamentando, usa medicamentos ou cuida de crianças, consulte um médico antes. Acesso e garantia são administrados pela Hotmart.',
+      'Este protocolo compartilha práticas naturais de desparasitação. Se você tem sintomas, está grávida, amamentando, usa medicamentos ou cuida de crianças, consulte um médico antes.',
   },
 
   en: {
@@ -438,7 +438,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     subtitle:
       'The Lunar Protocol is the complete, natural, homemade path to free your body from the parasites that have lived in you for years — in the rhythm of the moon, step by step.',
     cta: 'Access the deworming protocol now',
-    heroTrust: 'Instant access via Hotmart · 5 languages included · 15-day guarantee',
+    learnMore: 'Learn more',
     shockLabel: '01. The origin',
     shockH: {
       before: 'The uncomfortable truth ',
@@ -723,7 +723,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     },
     finalSub: 'Your body has worked for them long enough. Now work for it.',
     footer:
-      'This protocol shares traditional, natural practices for educational purposes and does not replace medical diagnosis or treatment. If you have symptoms, are pregnant, breastfeeding, take medication or care for children, consult a doctor first. Access and guarantee are handled through Hotmart.',
+      'This protocol shares natural deworming practices. If you have symptoms, are pregnant, breastfeeding, take medication or care for children, consult a doctor first.',
   },
 
   de: {
@@ -748,7 +748,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     subtitle:
       'Das Mond-Protokoll ist der vollständige, natürliche und hausgemachte Weg, Ihren Körper von den Parasiten zu befreien, die seit Jahren in Ihnen leben — im Rhythmus des Mondes, Schritt für Schritt.',
     cta: 'Jetzt auf das Entwurmungsprotokoll zugreifen',
-    heroTrust: 'Sofortzugang über Hotmart · 5 Sprachen inklusive · 15 Tage Garantie',
+    learnMore: 'Mehr erfahren',
     shockLabel: '01. Der Ursprung',
     shockH: {
       before: 'Die unbequeme Wahrheit, die Ihnen ',
@@ -1033,7 +1033,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     },
     finalSub: 'Ihr Körper hat lange genug für sie gearbeitet. Jetzt arbeiten Sie für ihn.',
     footer:
-      'Dieses Protokoll vermittelt traditionelle, natürliche Praktiken zu Bildungszwecken und ersetzt keine ärztliche Diagnose oder Behandlung. Bei Symptomen, Schwangerschaft, Stillzeit, Medikamenteneinnahme oder bei Kindern konsultieren Sie vorher einen Arzt. Zugang und Garantie werden über Hotmart abgewickelt.',
+      'Dieses Protokoll vermittelt natürliche Entwurmungspraktiken. Bei Symptomen, Schwangerschaft, Stillzeit, Medikamenteneinnahme oder bei Kindern konsultieren Sie vorher einen Arzt.',
   },
 
   es: {
@@ -1058,7 +1058,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     subtitle:
       'El Protocolo Lunar es el camino completo, natural y casero para liberar tu cuerpo de los parásitos que viven en ti desde hace años — al ritmo de la luna, paso a paso.',
     cta: 'Accede ahora al protocolo de desparasitación',
-    heroTrust: 'Acceso inmediato vía Hotmart · 5 idiomas incluidos · Garantía de 15 días',
+    learnMore: 'Saber más',
     shockLabel: '01. El origen',
     shockH: {
       before: 'La verdad incómoda que ',
@@ -1343,7 +1343,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     },
     finalSub: 'Tu cuerpo ya trabajó demasiado para ellos. Ahora trabaja para él.',
     footer:
-      'Este protocolo comparte prácticas tradicionales y naturales con fines educativos y no sustituye el diagnóstico ni el tratamiento médico. Si tienes síntomas, estás embarazada, en lactancia, tomas medicamentos o cuidas niños, consulta antes a un médico. El acceso y la garantía se gestionan a través de Hotmart.',
+      'Este protocolo comparte prácticas naturales de desparasitación. Si tienes síntomas, estás embarazada, en lactancia, tomas medicamentos o cuidas niños, consulta antes a un médico.',
   },
 
   fr: {
@@ -1368,7 +1368,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     subtitle:
       'Le Protocole Lunaire est le chemin complet, naturel et fait maison pour libérer votre corps des parasites qui vivent en vous depuis des années — au rythme de la lune, pas à pas.',
     cta: 'Accéder maintenant au protocole de vermifugation',
-    heroTrust: 'Accès immédiat via Hotmart · 5 langues incluses · Garantie de 15 jours',
+    learnMore: 'En savoir plus',
     shockLabel: '01. L’origine',
     shockH: {
       before: 'La vérité inconfortable que ',
@@ -1653,6 +1653,6 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     },
     finalSub: 'Votre corps a assez travaillé pour eux. Travaillez maintenant pour lui.',
     footer:
-      "Ce protocole partage des pratiques traditionnelles et naturelles à but éducatif et ne remplace ni diagnostic ni traitement médical. En cas de symptômes, de grossesse, d'allaitement, de médicaments ou pour les enfants, consultez d'abord un médecin. L'accès et la garantie sont gérés via Hotmart.",
+      "Ce protocole partage des pratiques naturelles de vermifugation. En cas de symptômes, de grossesse, d'allaitement, de médicaments ou pour les enfants, consultez d'abord un médecin.",
   },
 };

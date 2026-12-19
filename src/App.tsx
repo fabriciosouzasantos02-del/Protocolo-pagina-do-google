@@ -15,6 +15,7 @@ import {
   Feather,
   ChevronDown,
   ArrowUpRight,
+  ArrowDown,
 } from 'lucide-react';
 import {
   clearManualLanguage,
@@ -145,7 +146,7 @@ export default function App() {
               <ProtocolVideoPlayer labels={t.videoPlayer} />
             </div>
 
-            <div className="pt-4 space-y-4">
+            <div className="pt-4 flex flex-col items-center gap-3.5">
               <a
                 href={CHECKOUT_URL}
                 target="_blank"
@@ -156,7 +157,17 @@ export default function App() {
                 <ArrowUpRight className="w-4.5 h-4.5 shrink-0" aria-hidden="true" />
               </a>
 
-              <p className="text-[13px] text-[#989284]">{t.heroTrust}</p>
+              <a
+                href="#protocolo"
+                onClick={(e) => {
+                  e.preventDefault();
+                  document.getElementById('protocolo')?.scrollIntoView({ behavior: 'smooth' });
+                }}
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-2.5 rounded-xl text-[14.5px] font-medium text-[#fce0ad] border border-[#d4a359]/40 bg-[#111a13]/70 hover:bg-[#dfb76c]/12 hover:border-[#dfb76c]/75 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#dfb76c]"
+              >
+                <span>{t.learnMore}</span>
+                <ArrowDown className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </a>
             </div>
           </div>
         </section>
