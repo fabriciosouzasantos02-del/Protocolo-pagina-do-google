@@ -376,7 +376,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     faq: [
       {
         q: 'Como recebo meu acesso?',
-        a: 'Imediatamente após o pagamento, a Hotmart envia um e-mail com seu arquivo de acesso. Um toque no botão dentro dele — e a plataforma abre no seu navegador. Sem espera, sem envio.',
+        a: 'Imediatamente após preencher o formulário completo, a Hotmart envia um e-mail com seu arquivo de acesso. Um toque no botão dentro dele — e a plataforma abre no seu navegador. Sem espera, sem envio.',
       },
       {
         q: 'Isso é um PDF ou ebook?',
@@ -686,7 +686,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     faq: [
       {
         q: 'How do I receive my access?',
-        a: 'Immediately after checkout, Hotmart sends you an email with your access file. One tap on the button inside — and the platform opens in your browser. No waiting, no shipping.',
+        a: 'Immediately after completing the full form, Hotmart sends you an email with your access file. One tap on the button inside — and the platform opens in your browser. No waiting, no shipping.',
       },
       {
         q: 'Is this a PDF or an ebook?',
@@ -996,7 +996,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     faq: [
       {
         q: 'Wie erhalte ich meinen Zugang?',
-        a: 'Sofort nach dem Abschluss sendet Ihnen Hotmart eine E-Mail mit Ihrer Zugangsdatei. Ein Tipp auf die Schaltfläche darin — und die Plattform öffnet sich in Ihrem Browser. Kein Warten, kein Versand.',
+        a: 'Sofort nach dem vollständigen Ausfüllen des Formulars sendet Ihnen Hotmart eine E-Mail mit Ihrer Zugangsdatei. Ein Tipp auf die Schaltfläche darin — und die Plattform öffnet sich in Ihrem Browser. Kein Warten, kein Versand.',
       },
       {
         q: 'Ist das ein PDF oder ein E-Book?',
@@ -1306,7 +1306,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     faq: [
       {
         q: '¿Cómo recibo mi acceso?',
-        a: 'Inmediatamente después del pago, Hotmart te envía un correo con tu archivo de acceso. Un toque en el botón dentro — y la plataforma se abre en tu navegador. Sin esperas, sin envíos.',
+        a: 'Inmediatamente después de completar el formulario completo, Hotmart te envía un correo con tu archivo de acceso. Un toque en el botón dentro — y la plataforma se abre en tu navegador. Sin esperas, sin envíos.',
       },
       {
         q: '¿Es un PDF o un ebook?',
@@ -1616,7 +1616,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
     faq: [
       {
         q: 'Comment vais-je recevoir mon accès ?',
-        a: "Immédiatement après le paiement, Hotmart vous envoie un e-mail avec votre fichier d'accès. Un toucher sur le bouton à l'intérieur — et la plateforme s'ouvre dans votre navigateur. Ni attente, ni livraison.",
+        a: "Immédiatement après avoir rempli le formulaire complet, Hotmart vous envoie un e-mail avec votre fichier d'accès. Un toucher sur le bouton à l'intérieur — et la plateforme s'ouvre dans votre navigateur. Ni attente, ni livraison.",
       },
       {
         q: 'Est-ce un PDF ou un ebook ?',
