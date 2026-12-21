@@ -30,6 +30,7 @@ export function ProtocolHeader({
     { href: '#conteudo', label: t.nav.inside },
     { href: '#garantia', label: t.nav.guarantee },
     { href: '#faq', label: t.nav.faq },
+    { href: '#perguntas', label: t.nav.questions },
   ];
 
   return (
@@ -60,7 +61,7 @@ export function ProtocolHeader({
         {/* Zone 2: 4 concise single-line nav links */}
         <nav
           aria-label="Navegação principal"
-          className="hidden lg:flex items-center gap-7 text-sm font-medium text-[#c3bdb1]"
+          className="hidden lg:flex items-center gap-6 text-sm font-medium text-[#c3bdb1]"
         >
           {navLinks.map((link) => (
             <a

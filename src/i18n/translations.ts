@@ -33,6 +33,7 @@ export interface TranslationContent {
     inside: string;
     guarantee: string;
     faq: string;
+    questions: string;
     ctaShort: string;
     autoDeviceLabel: string;
     languageMenuLabel: string;
@@ -122,6 +123,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       inside: 'Conteúdo',
       guarantee: 'Garantia',
       faq: 'Dúvidas',
+      questions: 'Três perguntas sinceras',
       ctaShort: 'Acessar',
       autoDeviceLabel: 'Automático (dispositivo)',
       languageMenuLabel: 'Idioma',
@@ -438,6 +440,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       inside: 'Inside',
       guarantee: 'Guarantee',
       faq: 'FAQ',
+      questions: 'Three sincere questions',
       ctaShort: 'Access',
       autoDeviceLabel: 'Automatic (device)',
       languageMenuLabel: 'Language',
@@ -754,6 +757,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       inside: 'Inhalt',
       guarantee: 'Garantie',
       faq: 'FAQ',
+      questions: 'Drei ehrliche Fragen',
       ctaShort: 'Zugang',
       autoDeviceLabel: 'Automatisch (Gerät)',
       languageMenuLabel: 'Sprache',
@@ -1070,6 +1074,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       inside: 'Contenido',
       guarantee: 'Garantía',
       faq: 'Preguntas',
+      questions: 'Tres preguntas sinceras',
       ctaShort: 'Acceder',
       autoDeviceLabel: 'Automático (dispositivo)',
       languageMenuLabel: 'Idioma',
@@ -1386,6 +1391,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       inside: 'Contenu',
       guarantee: 'Garantie',
       faq: 'Questions',
+      questions: 'Trois questions sincères',
       ctaShort: 'Accéder',
       autoDeviceLabel: 'Automatique (appareil)',
       languageMenuLabel: 'Langue',

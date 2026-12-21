@@ -483,7 +483,7 @@ export default function App() {
         </section>
 
         {/* THREE HONEST QUESTIONS (micro-yes before final block) */}
-        <section className="pt-16 md:pt-24">
+        <section id="perguntas" className="pt-16 md:pt-24 scroll-mt-20">
           <div className="max-w-[700px] mx-auto text-center space-y-6">
             <h2 className="font-display text-[clamp(1.6rem,3.4vw,2.3rem)] font-medium leading-[1.2] text-[#ece6dc] text-balance">
               {t.yesH}
