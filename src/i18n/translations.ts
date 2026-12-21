@@ -102,6 +102,12 @@ export interface TranslationContent {
   faq: Array<{ q: string; a: string }>;
   finalH: HighlightHeading;
   finalSub: string;
+  yesH: string;
+  yes1: string;
+  yes2: string;
+  yes3: string;
+  moonNote: string;
+  verifiedLabel: string;
   footer: string;
 }
 
@@ -228,7 +234,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       before: 'A transformação após eliminar os parasitas do seu corpo',
       em: '',
     },
-    altDawn: 'Amanhecer tranquilo com chá de ervas, cravos, noz-verde e pilão sob sombra de lua crescente',
+    altDawn: 'Amanhecer tranquilo sob sombra de lua crescente',
     transCards: [
       {
         title: 'Acordar leve e motivado',
@@ -412,6 +418,12 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       em: 'Esteja pronto.',
     },
     finalSub: 'Seu corpo já trabalhou demais para eles. Agora trabalhe por ele.',
+    yesH: 'Três perguntas honestas',
+    yes1: 'Você se sente cansado com frequência, mesmo dormindo o suficiente?',
+    yes2: 'Você sente que algo no seu corpo está em desequilíbrio?',
+    yes3: 'Você gostaria de um caminho natural e caseiro — passo a passo, sem produtos prontos?',
+    moonNote: 'O protocolo segue o ritmo da lua — sua próxima janela é calculada automaticamente para você.',
+    verifiedLabel: 'Verificado',
     footer:
       'Este protocolo compartilha práticas naturais de desparasitação. Se você tem sintomas, está grávida, amamentando, usa medicamentos ou cuida de crianças, consulte um médico antes.',
   },
@@ -538,7 +550,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       before: 'The transformation after eliminating the parasites from your body',
       em: '',
     },
-    altDawn: 'Peaceful morning table with herbal tea, dried cloves, green walnut hulls, and a mortar under a crescent shadow',
+    altDawn: 'Peaceful morning light under a crescent moon shadow',
     transCards: [
       {
         title: 'Wake up light and motivated',
@@ -722,6 +734,12 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       em: 'Be ready.',
     },
     finalSub: 'Your body has worked for them long enough. Now work for it.',
+    yesH: 'Three honest questions',
+    yes1: 'Do you often feel tired even though you sleep enough?',
+    yes2: 'Do you feel that something in your body is out of balance?',
+    yes3: 'Would you like a natural, homemade path — step by step, with no ready-made products?',
+    moonNote: 'The protocol follows the rhythm of the moon — your next window is calculated automatically for you.',
+    verifiedLabel: 'Verified',
     footer:
       'This protocol shares natural deworming practices. If you have symptoms, are pregnant, breastfeeding, take medication or care for children, consult a doctor first.',
   },
@@ -848,7 +866,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       before: 'Die Veränderung, nachdem Sie die Parasiten aus Ihrem Körper entfernt haben',
       em: '',
     },
-    altDawn: 'Ruhiger Morgentisch mit Kräutertee, Nelken, Walnussschalen und Mörser im Licht der Mondsichel',
+    altDawn: 'Ruhiges Morgenlicht im Schein der Mondsichel',
     transCards: [
       {
         title: 'Leicht und motiviert aufwachen',
@@ -1032,6 +1050,12 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       em: 'Seien Sie bereit.',
     },
     finalSub: 'Ihr Körper hat lange genug für sie gearbeitet. Jetzt arbeiten Sie für ihn.',
+    yesH: 'Drei ehrliche Fragen',
+    yes1: 'Fühlen Sie sich oft müde, obwohl Sie genug schlafen?',
+    yes2: 'Haben Sie das Gefühl, dass in Ihrem Körper etwas nicht im Gleichgewicht ist?',
+    yes3: 'Möchten Sie einen natürlichen, hausgemachten Weg — Schritt für Schritt, ohne Fertigprodukte?',
+    moonNote: 'Das Protokoll folgt dem Rhythmus des Mondes — Ihr nächstes Fenster wird automatisch für Sie berechnet.',
+    verifiedLabel: 'Verifiziert',
     footer:
       'Dieses Protokoll vermittelt natürliche Entwurmungspraktiken. Bei Symptomen, Schwangerschaft, Stillzeit, Medikamenteneinnahme oder bei Kindern konsultieren Sie vorher einen Arzt.',
   },
@@ -1158,7 +1182,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       before: 'La transformación tras eliminar los parásitos de tu cuerpo',
       em: '',
     },
-    altDawn: 'Amanecer sereno con infusión herbal, clavos, nuez verde y mortero bajo sombra lunar',
+    altDawn: 'Amanecer sereno bajo la sombra de la luna creciente',
     transCards: [
       {
         title: 'Despertar ligero y motivado',
@@ -1342,6 +1366,12 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       em: 'Prepárate.',
     },
     finalSub: 'Tu cuerpo ya trabajó demasiado para ellos. Ahora trabaja para él.',
+    yesH: 'Tres preguntas honestas',
+    yes1: '¿Te sientes a menudo cansado aunque duermas lo suficiente?',
+    yes2: '¿Sientes que algo en tu cuerpo está en desequilibrio?',
+    yes3: '¿Te gustaría un camino natural y casero — paso a paso, sin productos listos?',
+    moonNote: 'El protocolo sigue el ritmo de la luna — tu próxima ventana se calcula automáticamente para ti.',
+    verifiedLabel: 'Verificado',
     footer:
       'Este protocolo comparte prácticas naturales de desparasitación. Si tienes síntomas, estás embarazada, en lactancia, tomas medicamentos o cuidas niños, consulta antes a un médico.',
   },
@@ -1468,7 +1498,7 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       before: 'La transformation après avoir éliminé les parasites de votre corps',
       em: '',
     },
-    altDawn: 'Aube sereine avec tisane, clous de girofle, noix verte et mortier sous un croissant de lumière',
+    altDawn: 'Aube sereine sous un croissant de lumière lunaire',
     transCards: [
       {
         title: 'Se réveiller léger et motivé',
@@ -1652,6 +1682,12 @@ export const TRANSLATIONS: Record<SupportedLang, TranslationContent> = {
       em: 'Soyez prêt.',
     },
     finalSub: 'Votre corps a assez travaillé pour eux. Travaillez maintenant pour lui.',
+    yesH: 'Trois questions honnêtes',
+    yes1: 'Vous sentez-vous souvent fatigué, même en dormant assez ?',
+    yes2: 'Avez-vous le sentiment que quelque chose dans votre corps est déséquilibré ?',
+    yes3: 'Souhaitez-vous un chemin naturel et fait maison — pas à pas, sans produits prêts ?',
+    moonNote: 'Le protocole suit le rythme de la lune — votre prochaine fenêtre est calculée automatiquement pour vous.',
+    verifiedLabel: 'Vérifié',
     footer:
       "Ce protocole partage des pratiques naturelles de vermifugation. En cas de symptômes, de grossesse, d'allaitement, de médicaments ou pour les enfants, consultez d'abord un médecin.",
   },

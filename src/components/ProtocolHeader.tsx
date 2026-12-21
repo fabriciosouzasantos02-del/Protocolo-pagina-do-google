@@ -41,6 +41,20 @@ export function ProtocolHeader({
           className="font-display text-[17px] md:text-[19px] font-semibold tracking-[0.02em] text-[#ece6dc] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#dfb76c] rounded-sm"
         >
           {t.brandName}
+          <svg
+            className="inline-block align-[-3px] ml-2"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            role="img"
+            aria-label={t.verifiedLabel}
+          >
+            <circle cx="12" cy="12" r="11" fill="#1877F2" />
+            <path
+              d="M10.6 15.6 7.4 12.4l1.4-1.4 1.8 1.8 4.6-4.6 1.4 1.4z"
+              fill="#fff"
+            />
+          </svg>
         </a>
 
         {/* Zone 2: 4 concise single-line nav links */}

@@ -482,6 +482,25 @@ export default function App() {
           </div>
         </section>
 
+        {/* THREE HONEST QUESTIONS (micro-yes before final block) */}
+        <section className="pt-16 md:pt-24">
+          <div className="max-w-[700px] mx-auto text-center space-y-6">
+            <h2 className="font-display text-[clamp(1.6rem,3.4vw,2.3rem)] font-medium leading-[1.2] text-[#ece6dc] text-balance">
+              {t.yesH}
+            </h2>
+            <ul className="space-y-4 text-left">
+              {[t.yes1, t.yes2, t.yes3].map((q) => (
+                <li
+                  key={q}
+                  className="rounded-lg border border-[#d4a359]/20 bg-[#0d140f]/90 px-6 py-5 font-editorial italic text-[18px] md:text-[19px] leading-[1.55] text-[#c3bdb1]"
+                >
+                  {q}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         {/* FINAL CTA */}
         <section className="pt-16 md:pt-24">
           <div className="rounded-lg border border-[#d4a359]/30 bg-[#0d140f]/95 px-6 py-14 md:px-12 md:py-18 text-center space-y-6">
@@ -501,6 +520,10 @@ export default function App() {
               {t.finalSub}
             </p>
 
+            <p className="text-[14.5px] leading-[1.65] text-[#989284] max-w-[520px] mx-auto">
+              {t.moonNote}
+            </p>
+
             <div className="pt-3">
               <a
                 href={CHECKOUT_URL}
@@ -517,7 +540,7 @@ export default function App() {
       </main>
 
       {/* QUIET FOOTER */}
-      <footer className="border-t border-[#d4a359]/18 bg-[#070b08] pb-24 sm:pb-12">
+      <footer className="border-t border-[#d4a359]/18 bg-[#070b08] pb-28">
         <div className="max-w-[920px] mx-auto px-5 md:px-8 pt-10 space-y-6 text-center">
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs">
             {SUPPORTED_LANGS.map((code) => (
